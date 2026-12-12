@@ -4,22 +4,34 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex" />
-  <meta http-equiv="refresh" content="0; url=https://telecom-leading-london-spatial.trycloudflare.com/" />
   <title>SaloBit</title>
   <style>
     html,body{height:100%;margin:0;background:#0f141b;color:#e8eef6;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-    .wrap{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px}
+    .wrap{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:24px;text-align:center}
     .spinner{width:34px;height:34px;border-radius:50%;border:3px solid #2a3644;border-top-color:#4da3ff;animation:spin 1s linear infinite}
     @keyframes spin{to{transform:rotate(360deg)}}
     a{color:#7ab8ff}
   </style>
-  <script>location.replace("https://telecom-leading-london-spatial.trycloudflare.com/");</script>
+  <script>
+    (function () {
+      // Telegram РїРµСЂРµРґР°С‘С‚ initData РІРѕ С„СЂР°РіРјРµРЅС‚Рµ (#tgWebAppData=...).
+      // РЎРѕС…СЂР°РЅСЏРµРј Рё query, Рё hash, РёРЅР°С‡Рµ Р°РІС‚РѕСЂРёР·Р°С†РёСЏ Mini App Р»РѕРјР°РµС‚СЃСЏ.
+      var target = "https://telecom-leading-london-spatial.trycloudflare.com/";
+      location.replace(target + location.search + location.hash);
+    })();
+  </script>
 </head>
 <body>
   <div class="wrap">
     <div class="spinner"></div>
     <div>РћС‚РєСЂС‹РІР°РµРј SaloBitвЂ¦</div>
-    <div><a href="https://telecom-leading-london-spatial.trycloudflare.com/">РћС‚РєСЂС‹С‚СЊ РІСЂСѓС‡РЅСѓСЋ</a></div>
+    <div><a id="manual" href="https://telecom-leading-london-spatial.trycloudflare.com/">РћС‚РєСЂС‹С‚СЊ РІСЂСѓС‡РЅСѓСЋ</a></div>
   </div>
+  <script>
+    (function () {
+      var link = document.getElementById("manual");
+      if (link) { link.href = "https://telecom-leading-london-spatial.trycloudflare.com/" + location.search + location.hash; }
+    })();
+  </script>
 </body>
 </html>
