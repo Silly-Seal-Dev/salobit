@@ -1,0 +1,1 @@
+import{z as e}from"./useMediaQuery-Cq_8QIix.js";var t=/^\d+$/;function n(e){let t=e?.trim()??``;return t===``?null:t}function r(e){let r=n(e);return r&&t.test(r)?`u${r}`:null}function i(t,i){return n(t?.displayName)||n(t?.username)||r(t?.externalId)||(n(i)??e().common.unnamed)}export{i as t};

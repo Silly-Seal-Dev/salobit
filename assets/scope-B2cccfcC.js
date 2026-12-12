@@ -1,0 +1,1 @@
+function e(e,t){return e!==`manager`||!t?!1:t.length===0}function t(e,t){return!!e&&!!t&&e===t}export{t as n,e as t};

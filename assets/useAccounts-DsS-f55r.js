@@ -1,0 +1,1 @@
+import{t as e}from"./api-DGsx_Wfj.js";import{r as t}from"./ErrorBanner-COhg8BmG.js";function n(n){let r=t(t=>e.accounts({connectionId:n},t),[n],{enabled:n!==null,cacheKey:`accounts:${n??`none`}`});return{accounts:r.data?.items??[],loading:r.loading,reload:r.reload}}export{n as t};
